@@ -1,0 +1,2 @@
+C:/Users/irie5/OCR-App-main/android/app/.cxx/Debug/r3j1w3h6/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/irie5/OCR-App-main/android/app/.cxx/Debug/r3j1w3h6/arm64-v8a/CMakeFiles/rebuild_cache.dir

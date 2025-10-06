@@ -1,0 +1,2 @@
+D:/OCR-App-main/android/app/.cxx/RelWithDebInfo/1c1f146t/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/OCR-App-main/android/app/.cxx/RelWithDebInfo/1c1f146t/armeabi-v7a/CMakeFiles/rebuild_cache.dir
